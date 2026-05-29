@@ -1,9 +1,9 @@
 package com.test.note;
 
 
-import org.spring.hibernate.annotation.Entity;
-import org.spring.hibernate.annotation.Id;
-import org.spring.hibernate.annotation.Table;
+import com.test.person.Person;
+import org.spring.annotation.JsonIgnore;
+import org.spring.hibernate.annotation.*;
 
 import java.io.Serializable;
 
@@ -14,6 +14,11 @@ public class Note implements Serializable {
     private Long id;
     private String title;
     private String content;
+
+    @JsonIgnore
+    @ManyToOne // by default EAGER
+    @JoinColumn(name = "person_id")
+    private Person person;
 
     public Note(String title, String text) {
         this.title = title;
@@ -37,10 +42,6 @@ public class Note implements Serializable {
         return id;
     }
 
-    public void setId(Long id) {
-        this.id = id;
-    }
-
     public String getTitle() {
         return title;
     }
@@ -55,5 +56,13 @@ public class Note implements Serializable {
 
     public void setContent(String content) {
         this.content = content;
+    }
+
+    public Person getPerson() {
+        return person;
+    }
+
+    public void setPerson(Person person) {
+        this.person = person;
     }
 }

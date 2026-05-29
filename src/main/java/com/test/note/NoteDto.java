@@ -2,6 +2,7 @@ package com.test.note;
 
 public class NoteDto {
     private String title;
+    private String content;
 
     public String getContent() {
         return content;
@@ -19,7 +20,6 @@ public class NoteDto {
         this.title = title;
     }
 
-    private String content;
     public NoteDto(String title, String content) {
         this.title = title;
         this.content = content;

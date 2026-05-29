@@ -1,4 +1,4 @@
-### POST requets
+### POST requet
 POST http://localhost:8080/note/create
 Content-Type: application/json
 
@@ -7,21 +7,21 @@ Content-Type: application/json
   "content": "Hello from raw socket client"
 }
 
-### GET requets
+### GET requet
 GET http://localhost:8080/note/1
 
-### PUT requets
+### PUT requet
 PUT http://localhost:8080/note/update
 Content-Type: application/json
 
 {
   "id": 1,
-  "title": "First note (updated)",
+  "title": "First note (updated 2)",
   "content": "Updated content"
 }
 
-### GET requets
+### GET requet
 GET http://localhost:8080/note/1
 
-### DELETE requets
+### DELETE requet
 DELETE http://localhost:8080/note/1

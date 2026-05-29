@@ -1,0 +1,45 @@
+### POST request
+POST http://localhost:8080/person/create
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "notes": [
+    {
+      "title": "First note",
+      "content": "First note content"
+    },
+    {
+      "title": "Second note",
+      "content": "Second note content"
+    }
+  ]
+}
+
+### GET request
+GET http://localhost:8080/person/1
+
+### PUT request
+PUT http://localhost:8080/person/update
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "John Doe (updated)",
+  "notes": [
+    {
+      "id": 1,
+      "title": "First note (updated)",
+      "content": "Updated content"
+    }
+  ]
+}
+
+### GET request
+GET http://localhost:8080/person/1
+
+### GET request
+GET http://localhost:8080/person/1/notes
+
+### DELETE request
+DELETE http://localhost:8080/person/1
